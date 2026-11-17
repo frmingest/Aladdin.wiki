@@ -59,14 +59,15 @@ flowchart TD
     GF --> UX
     UX -- "findings" --> FE
     RA -- "findings" --> BE
+    PQ -.-> UX
     M -. "when the work calls for it" .-> CONSULT
 
     subgraph GUARD["Guardrails that need no agent"]
         CI["CI: ruff, pytest, migrations, tsc, eslint,<br/>vitest, build, gitleaks, E2E, PR template check"]
         HK["Hooks: no in-place prompt edits,<br/>no PR without the template"]
     end
-    M --> GUARD
-    GUARD --> F
+    RA ~~~ GUARD
+    DS ~~~ GUARD
 ```
 
 ## The team, one by one
