@@ -2,6 +2,9 @@
 
 Aladdin is Faiz's personal, investment-grade portfolio analysis webapp: a Buffett/Munger-style equity advisor with a game mode.
 
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/9f1ae1c3-2f86-44a2-a0be-1575951c1e14" />
+
+
 ## Pages
 
 - [Team Org Chart](Team-Org-Chart): who is on the agent team, what each one does, how they fit together, and the gaps to fill.
